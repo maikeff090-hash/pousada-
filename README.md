@@ -1,15 +1,20 @@
-# Casa Arvora — website
+# Casa Arvora — projeto Lovable
 
-Site institucional responsivo da Casa Arvora, alojamento rural em Ribeira do Conde, Lousã, Portugal.
+Website desenvolvido no Lovable com React, TypeScript, TanStack Start e Tailwind CSS.
 
-## Estrutura
-- `index.html`: página principal, estilos e interações responsivas.
+## Desenvolvimento
 
-## Visualizar
-Abra `index.html` num navegador ou publique o repositório com GitHub Pages.
+```bash
+npm install
+npm run dev
+```
 
-## Conteúdo e imagens
-As fotografias utilizadas são carregadas do site oficial da Casa Arvora. Links de reserva, contacto e redes sociais apontam para os canais oficiais.
+## Build
 
-## Nota
-Antes de publicar para o cliente, confirmar os textos, capacidades dos quartos, condições de reserva e direitos de utilização das fotografias.
+```bash
+npm run build
+```
+
+O projeto contém a página institucional da Casa Arvora, alojamento rural em Ribeira do Conde, Lousã, Portugal. As fotografias são carregadas do site oficial. Antes de publicar, confirmar textos, capacidades, condições de reserva e direitos de utilização das imagens.
+
+Editor Lovable: https://lovable.dev/projects/a7421d94-bc8c-46ed-b7dd-bf0c1871e893
